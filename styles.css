@@ -1551,7 +1551,41 @@ button {
     }
     
     .menu-sidebar {
-        display: none; /* Hide sidebar on mobile/tablet, rely on sticky categories */
+        display: block;
+        position: static;
+        max-height: none;
+        padding: 0 0 16px 0;
+        margin-bottom: 20px;
+        background-color: transparent;
+        box-shadow: none;
+        border: none;
+        border-bottom: 1px dashed rgba(44, 26, 17, 0.08);
+    }
+    
+    .sidebar-widget h4 {
+        display: none;
+    }
+    
+    .subcategories-list {
+        display: flex;
+        flex-direction: row;
+        gap: 8px;
+        overflow-x: auto;
+        padding: 4px 0;
+        scrollbar-width: none;
+    }
+    
+    .subcategories-list::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .subcat-link {
+        white-space: nowrap;
+        background-color: var(--color-bg-secondary);
+        border: 1px solid rgba(44, 26, 17, 0.08);
+        box-shadow: var(--shadow-sm);
+        padding: 6px 14px;
+        font-size: 0.8rem;
     }
 }
 

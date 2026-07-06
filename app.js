@@ -473,10 +473,12 @@ document.addEventListener('DOMContentLoaded', () => {
             menuSidebar.style.display = 'none';
             document.querySelector('.menu-display').style.gridTemplateColumns = '1fr';
         } else {
-            // Restore sidebar on larger displays
+            // Restore sidebar
+            menuSidebar.style.display = 'block';
             if (window.innerWidth > 1024) {
-                menuSidebar.style.display = 'block';
                 document.querySelector('.menu-display').style.gridTemplateColumns = '240px 1fr';
+            } else {
+                document.querySelector('.menu-display').style.gridTemplateColumns = '1fr';
             }
             
             // Build subcategories list HTML
@@ -489,14 +491,28 @@ document.addEventListener('DOMContentLoaded', () => {
             
             subcategoriesList.innerHTML = listHTML;
 
+            // Helper to scroll to menu section top safely with sticky header offset
+            const scrollToMenuSection = () => {
+                const targetEl = document.getElementById('menu-section');
+                if (targetEl) {
+                    const headerHeight = document.querySelector('.header').offsetHeight || 80;
+                    const offsetPosition = window.pageYOffset + targetEl.getBoundingClientRect().top - headerHeight;
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            };
+
             // Bind click events to subcategory links
             document.querySelectorAll('.subcat-link').forEach(link => {
                 link.addEventListener('click', (e) => {
                     e.preventDefault();
                     document.querySelectorAll('.subcat-link').forEach(l => l.classList.remove('active'));
-                    e.target.classList.add('active');
-                    currentSubcategory = e.target.dataset.subcategory;
+                    e.target.closest('.subcat-link').classList.add('active');
+                    currentSubcategory = e.target.closest('.subcat-link').dataset.subcategory;
                     renderMenus();
+                    scrollToMenuSection();
                 });
             });
         }
@@ -518,6 +534,17 @@ document.addEventListener('DOMContentLoaded', () => {
             
             populateSubcategories();
             renderMenus();
+
+            // Smooth scroll to menu section
+            const targetEl = document.getElementById('menu-section');
+            if (targetEl) {
+                const headerHeight = document.querySelector('.header').offsetHeight || 80;
+                const offsetPosition = window.pageYOffset + targetEl.getBoundingClientRect().top - headerHeight;
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
         });
     });
 
