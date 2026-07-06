@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah Makan Lesehan Nambah Donk - Kuliner Sunda & Lesehan Tradisional</title>
+    <meta name="description" content="Nikmati hidangan khas Sunda, Gurame Bakar Madu, Ayam Taliwang, dan aneka masakan lesehan lezat lainnya di Rumah Makan Lesehan Nambah Donk. Pesan online sekarang!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Logo Lesehan Nambah Donk" class="logo-img">
+                <span class="logo-text">Nambah<span>Donk</span></span>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#menu-section" class="nav-link">Menu</a>
+                <a href="#tentang-kami" class="nav-link">Tentang Kami</a>
+                <a href="#kontak" class="nav-link">Hubungi Kami</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="cart-toggle-btn" id="cart-toggle" aria-label="Lihat Keranjang">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg" style="background-image: linear-gradient(to right, rgba(20, 10, 5, 0.9), rgba(20, 10, 5, 0.4)), url('assets/hero.png');"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle"><i class="fa-solid fa-utensils"></i> Rumah Makan Lesehan Keluarga</span>
+                <h1 class="hero-title">Sensasi Kelezatan Kuliner Tradisional yang Bikin <span>Nambah Terus!</span></h1>
+                <p class="hero-desc">Nikmati aneka hidangan ikan segar, ayam bakar bumbu khas, masakan lombok taliwang, serta paket hemat makan bersama keluarga dalam suasana lesehan yang asri dan nyaman.</p>
+                <div class="hero-btns">
+                    <a href="#menu-section" class="btn btn-primary">Lihat Menu Kami</a>
+                    <a href="#tentang-kami" class="btn btn-outline">Pelajari Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights / Key Features -->
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                <h3>Bahan Segar Pilihan</h3>
+                <p>Ikan langsung diambil dari kolam dan dimasak dengan rempah-rempah segar alami.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+                <h3>100% Halal & Higienis</h3>
+                <p>Seluruh menu dijamin halal dan diolah dengan standar kebersihan yang tinggi.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-people-group"></i></div>
+                <h3>Nyaman untuk Keluarga</h3>
+                <p>Suasana santai lesehan yang sangat cocok untuk gathering keluarga dan rekan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu-section" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Daftar Hidangan</span>
+                <h2 class="section-title">Jelajahi Menu Istimewa Kami</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Search & Filter Controls -->
+            <div class="menu-controls">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="menu-search" placeholder="Cari makanan, minuman, atau paket...">
+                </div>
+                
+                <!-- Category Tabs (Sticky) -->
+                <div class="category-tabs-container">
+                    <div class="category-tabs" id="category-tabs">
+                        <button class="tab-btn active" data-category="all">
+                            <i class="fa-solid fa-border-all"></i> Semua Menu
+                        </button>
+                        <button class="tab-btn" data-category="masakan-ikan">
+                            <i class="fa-solid fa-fish"></i> Masakan Ikan
+                        </button>
+                        <button class="tab-btn" data-category="masakan-ayam">
+                            <i class="fa-solid fa-drumstick-bite"></i> Masakan Ayam & Bebek
+                        </button>
+                        <button class="tab-btn" data-category="aneka-masakan">
+                            <i class="fa-solid fa-bowl-rice"></i> Aneka Masakan
+                        </button>
+                        <button class="tab-btn" data-category="paket">
+                            <i class="fa-solid fa-boxes-packing"></i> Paket Hemat
+                        </button>
+                        <button class="tab-btn" data-category="minuman-snack">
+                            <i class="fa-solid fa-wine-glass-empty"></i> Minuman & Snack
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Listing Grid -->
+            <div class="menu-display">
+                <!-- Sidebar Subcategories (Desktop Only) -->
+                <aside class="menu-sidebar" id="menu-sidebar">
+                    <div class="sidebar-widget">
+                        <h4>Sub-Kategori</h4>
+                        <ul class="subcategories-list" id="subcategories-list">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Menu Cards Grid -->
+                <div class="menu-grid-container">
+                    <div class="menu-grid" id="menu-grid">
+                        <!-- Populated by JS -->
+                    </div>
+                    <!-- Empty State -->
+                    <div class="menu-empty" id="menu-empty" style="display: none;">
+                        <i class="fa-regular fa-face-frown"></i>
+                        <p>Ups, menu yang Anda cari tidak ditemukan. Coba ketik kata kunci lain.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Lesehan / About Us -->
+    <section id="tentang-kami" class="about">
+        <div class="container about-grid">
+            <div class="about-img-container">
+                <img src="assets/hero.png" alt="Suasana Lesehan Nambah Donk" class="about-img">
+                <div class="about-experience">
+                    <span class="exp-number">100%</span>
+                    <span class="exp-text">Citarasa<br>Authentic</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">Tentang Kami</span>
+                <h2 class="section-title">Rumah Makan Lesehan Nambah Donk</h2>
+                <div class="section-divider-left"></div>
+                <p>Rumah Makan Lesehan Nambah Donk adalah tempat makan keluarga bernuansa tradisional Sunda yang menyajikan hidangan lezat berkelas dengan harga terjangkau. Berawal dari kecintaan kami terhadap kuliner Nusantara, kami menghadirkan konsep lesehan yang santai, asri, dan akrab.</p>
+                <p>Menu andalan kami seperti Gurame Bakar Madu yang meresap hingga ke dalam serat dagingnya, Ayam Taliwang dengan sambal khas Lombok yang menggigit, serta ragam pepesan ikan mas yang gurih harum, siap memanjakan lidah Anda. Kami selalu berkomitmen memberikan pelayanan terbaik agar setiap kunjungan Anda berakhir dengan kepuasan yang membuat Anda ingin kembali lagi dan lagi (Nambah Donk!).</p>
+                <div class="about-features">
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Area lesehan luas & bersih</span>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Pelayanan ramah & cepat saji</span>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Bahan baku segar & diproses halal</span>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Parkir luas & ramah anak</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Info -->
+    <section id="kontak" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Informasi Kontak</span>
+                <h2 class="section-title">Kunjungi & Hubungi Kami</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-text">
+                            <h4>Lokasi Kami</h4>
+                            <p>Jl. Raya Lesehan Utama No. 88, Kota Wisata, Indonesia</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="info-text">
+                            <h4>Jam Operasional</h4>
+                            <p>Setiap Hari: 10:00 - 22:00 WIB</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-text">
+                            <h4>Kontak Telepon / WA</h4>
+                            <p>+62 812-3456-7890 (Reservasi)</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>info@nambahdonk.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <!-- Google Maps Iframe Placeholder Styled Professionally -->
+                    <div class="map-placeholder">
+                        <i class="fa-solid fa-map-location-dot map-icon"></i>
+                        <h4>Peta Rumah Makan Lesehan Nambah Donk</h4>
+                        <p>Lokasi kami sangat strategis dan mudah dijangkau dari pusat kota.</p>
+                        <a href="https://maps.app.goo.gl/XcJeXjj5mSmv9MyH9" target="_blank" class="btn btn-primary btn-sm">Buka di Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">Nambah<span>Donk</span></span>
+                </a>
+                <p>Sensasi Kelezatan Kuliner Tradisional Lesehan yang Bikin Nambah Terus. Kualitas rasa premium dengan harga kekeluargaan.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#menu-section">Menu Istimewa</a></li>
+                    <li><a href="#tentang-kami">Tentang Kami</a></li>
+                    <li><a href="#kontak">Hubungi Kami</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Menu Favorit</h4>
+                <ul>
+                    <li><a href="#menu-section">Gurame Bakar Madu</a></li>
+                    <li><a href="#menu-section">Ayam Taliwang Lombok</a></li>
+                    <li><a href="#menu-section">Pepes Ikan Mas</a></li>
+                    <li><a href="#menu-section">Paket 4 Orang</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Rumah Makan Lesehan Nambah Donk. Hak Cipta Dilindungi.</p>
+                <div class="footer-badges">
+                    <span class="badge badge-halal"><i class="fa-solid fa-heart"></i> Halal MUI</span>
+                    <span class="badge badge-chse"><i class="fa-solid fa-shield-halal"></i> Higienis</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar (Drawer) -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-basket-shopping"></i> Pesanan Anda</h3>
+            <button class="cart-close-btn" id="cart-close" aria-label="Tutup Keranjang">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items-container" id="cart-items-container">
+            <!-- Empty Cart State -->
+            <div class="cart-empty-msg" id="cart-empty-msg">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <p>Keranjang belanja masih kosong.<br>Pilih menu lezat kami untuk memulai.</p>
+            </div>
+            
+            <!-- Cart Items List -->
+            <div class="cart-items-list" id="cart-items-list">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+        
+        <div class="cart-summary" id="cart-summary" style="display: none;">
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">Rp 0</span>
+            </div>
+            
+            <hr class="summary-divider">
+            
+            <!-- Order Form Details -->
+            <form id="order-form" class="order-form">
+                <div class="form-group">
+                    <label for="customer-name">Nama Pemesan <span class="required">*</span></label>
+                    <input type="text" id="customer-name" required placeholder="Masukkan nama Anda...">
+                </div>
+                
+                <div class="form-group">
+                    <label>Pilihan Layanan <span class="required">*</span></label>
+                    <div class="service-type-toggle">
+                        <label class="toggle-option active">
+                            <input type="radio" name="service-type" value="dine-in" checked>
+                            <span><i class="fa-solid fa-chair"></i> Dine-In</span>
+                        </label>
+                        <label class="toggle-option">
+                            <input type="radio" name="service-type" value="delivery">
+                            <span><i class="fa-solid fa-bag-shopping"></i> Delivery</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-group" id="group-table-num">
+                    <label for="table-number">Nomor Meja <span class="required">*</span></label>
+                    <input type="number" id="table-number" min="1" max="50" placeholder="Nomor meja Anda (1-50)">
+                </div>
+
+                <div class="form-group" id="group-delivery-address" style="display: none;">
+                    <label for="delivery-address">Alamat Pengiriman <span class="required">*</span></label>
+                    <textarea id="delivery-address" rows="2" placeholder="Tulis alamat pengiriman lengkap..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="order-notes">Catatan Pesanan (Opsional)</label>
+                    <input type="text" id="order-notes" placeholder="Contoh: Gurame bakar agak pedas, dll.">
+                </div>
+
+                <div class="total-section">
+                    <span>Total Pembayaran</span>
+                    <span class="total-price" id="cart-total">Rp 0</span>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-block checkout-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Kirim Pesanan via WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <span id="toast-message">Item berhasil ditambahkan!</span>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
